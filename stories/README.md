@@ -58,7 +58,7 @@ python3 tools/story_candidates.py candidates --output /tmp/story_candidates.json
 
 ## 挿絵の依頼（Google Drive の CLAUDE-GPT フォルダ）
 
-作品を保存して push したら、スキル [`story-illustration`](../.claude/skills/story-illustration/SKILL.md) の手順で、挿絵の依頼ファイルを Google Drive の「CLAUDE-GPT」フォルダ（ID: `18AJjOCEZZTa-nw2DFd2a70T3RPIOdfc1`）に置き、置いた12時間後に完成画像の受け取りを予約する。ChatGPT が12時間おきに確認し、同じ日付・タイトルの `完成_YYYY-MM-DD_<題名>.*` を同じフォルダに置いてくれる。挿絵と投稿用テキストがそろうと投稿セットになる。フォルダ内の `運用ルール.md` が正なので、形式が変わっていないか毎回読む。
+作品を保存して push したら、スキル [`story-illustration`](../.claude/skills/story-illustration/SKILL.md) の手順で、挿絵の依頼ファイルを Google Drive の「CLAUDE-GPT」フォルダ（ID: `18AJjOCEZZTa-nw2DFd2a70T3RPIOdfc1`）に置き、そのあとに来る最初の 9:30（日本時間）に完成画像の受け取りを予約する。ChatGPT が毎日 9:00 に確認して描き、同じ日付・タイトルの `完成_YYYY-MM-DD_<題名>.*` を同じフォルダに置いてくれる。挿絵と投稿用テキストがそろうと投稿セットになる。フォルダ内の `運用ルール.md` が正なので、形式が変わっていないか毎回読む。
 
 - 「MUSE-GPT」フォルダは澪の曲紹介ストーリー専用。短編の依頼は置かない。
 - ファイル名：`依頼_YYYY-MM-DD_<題名>.md`（日本時間の日付。markdown のまま置き、Google ドキュメントに変換しない）
