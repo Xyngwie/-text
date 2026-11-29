@@ -197,7 +197,8 @@ def main():
     dump(progress_path, progress)
     analysis_path = OUT / 'analysis' / 'progress.json'
     analysis = json.loads(analysis_path.read_text(encoding='utf-8')) if analysis_path.exists() else None
-    stage4_summary = ('本人申告の実投稿18件を校正し、生成時の参照例を追加。未見の題材での検証はこれから。'
+    stage4_summary = ('本人申告の実投稿18件を校正し、生成時の参照例を追加。[検証手順](docs/STAGE4_VALIDATION.md)を4-1〜4-4に分け、'
+                      '4-1の[基準値](analysis/stage4/baseline_20261129.md)（草稿328件、Close採用率26/72）を固定。4-2以降の未見検証は本人承認待ち。'
                       if analysis and analysis.get('stage4_status') == 'owner_report_calibration_active_pending_prospective_validation'
                       else 'RSS・Issue・確定ログ取込パイプライン実装済み、本人試行を継続中。'
                       if analysis and analysis.get('stage4_status', '').startswith('pipeline_implemented')
