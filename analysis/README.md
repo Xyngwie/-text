@@ -6,7 +6,7 @@
 
 * **最新正式版**：**v040**（正本バージョンは [progress.json](progress.json) で管理）
 * **固定している正式規模**：164事例・452本人発言・19仮説（`codex-dialogue-001` の質問40件・本人発言41件の一問一答を併せて整理）
-* **RSS生成の参照先**：`v040/decision_policy.json` および `v040/publication_pairs.json`（校正済み6対・強度1.50〜2.50・1日最大6件）
+* **RSS生成の参照先**：`v040/decision_policy.json` および `v040/publication_pairs.json`（校正済み6対・強度1.50〜2.50・1日1件。2026-11-30に6件から変更）
 * **整合性検証コマンド**：
   ```bash
   python3 tools/validate_analysis.py --version v040
