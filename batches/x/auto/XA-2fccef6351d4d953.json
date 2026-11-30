@@ -1,0 +1,1286 @@
+{
+  "batch_id": "XA-2fccef6351d4d953",
+  "stage": 2,
+  "status": "ai_classified_not_owner_confirmed",
+  "count": 30,
+  "observation": "花粉症の症状や薬の服用、低気圧による体調への影響など、自身の身体的な状態に関するつぶやきが目立つ。また、未完了業務の報告書作成への苦痛や他人を「使える/使えない」と評することへの違和感など、日々の仕事や言動に対する所感を具体的に述べている。",
+  "observation_post_ids": [
+    "1102896200192221184",
+    "1103880629354033152",
+    "1103939508402176000"
+  ],
+  "source_ids": [
+    "x-archive-001"
+  ],
+  "context_post_ids": [
+    "x-archive-001:1102880773378437122",
+    "x-archive-001:1104269882873409536"
+  ],
+  "provenance": {
+    "provider": "Gemini",
+    "requested_model": "auto",
+    "selected_model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "usage": {
+      "promptTokenCount": 6741,
+      "candidatesTokenCount": 3269,
+      "totalTokenCount": 14256,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 6741
+        }
+      ],
+      "thoughtsTokenCount": 4246,
+      "serviceTier": "standard"
+    },
+    "executed_at": "2026-11-30T02:21:06.073249+00:00",
+    "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+    "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+    "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+    "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+    "execution_actor": "Xyngwie",
+    "executor": "github-actions"
+  },
+  "reviews": [
+    {
+      "post_id": "1102896200192221184",
+      "source_id": "x-archive-001",
+      "text_sha256": "d601cea87f0663b54c9c76d424d03e3098b19ad004686f8bf4ff0d5ec05c64cb",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "医薬品の購入報告と効果報告の予告",
+      "review_note": "前半はECサイトの自動生成文面を含むが追記部分は本人の記述",
+      "evidence_quote": "効果があれば、お知らせしようと思います。",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1102939121591480323",
+      "source_id": "x-archive-001",
+      "text_sha256": "567fbd156a0e07f8ca75be3f5e657d5aa1ef6b3589870491b93cc634fde374e8",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture"
+      ],
+      "speech_act": "海外ドラマのタイトルとエピソードの記録",
+      "review_note": "視聴記録と思われるが文脈は断片のみ",
+      "evidence_quote": "ウォーキングデッド1-3",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1102956174301786112",
+      "source_id": "x-archive-001",
+      "text_sha256": "74a5829a47455e0086b65162ba804b50a9d5e2e150ba1bc87970ed3a8a762e27",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手の発言に対するツッコミと驚きの表明",
+      "review_note": "会話の親投稿が入力にないため対象は不明",
+      "evidence_quote": "こらこらこらー！？",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103059420794114048",
+      "source_id": "x-archive-001",
+      "text_sha256": "e1accb9a09378511f4111ac095294a3b1c3d87ae6c70b73b64b2affbf146d4c4",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture"
+      ],
+      "speech_act": "ハッシュタグ企画に合わせたネタ画像の提示",
+      "review_note": "画像を通じたミーム・大喜利的な投稿",
+      "evidence_quote": "マガジン",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103068954677792769",
+      "source_id": "x-archive-001",
+      "text_sha256": "027df2a5f79488403419999278239a188b92c753c8e2e6218f50f6c2aea3a1ea",
+      "review_status": "ai_classified",
+      "authorship": "pasted",
+      "theme_confirmed": [
+        "society",
+        "culture"
+      ],
+      "speech_act": "他者投稿の拡散",
+      "review_note": "第三者の発言をリポストしたもので本人の見解記述なし",
+      "evidence_quote": "間違ってる所を教えてあげたら",
+      "context_status": "repost_external",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103083668451414016",
+      "source_id": "x-archive-001",
+      "text_sha256": "fc6e38c3835bc87ea8a0ea3817649a22eee70a053678f1f9ad464165bda5fb75",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture",
+        "life"
+      ],
+      "speech_act": "映画に関する投稿の失念と独り言",
+      "review_note": "映画企画または投稿の予定を思い出している様子",
+      "evidence_quote": "映画のやつ忘れてた…次はなんだっけな",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103084162473328640",
+      "source_id": "x-archive-001",
+      "text_sha256": "a865eb1e7011f9916d16aafe81de2ec72b7a54a0061ab61f232b7be3c81ff34a",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture"
+      ],
+      "speech_act": "映画企画のお題の想起",
+      "review_note": "返信先投稿が入力コンテキストに存在しない",
+      "evidence_quote": "影響を受けた映画…",
+      "context_status": "parent_available",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103136383403614208",
+      "source_id": "x-archive-001",
+      "text_sha256": "7375f1734592a14aa2d52d0e7ef409c3bd75fcf8ecffed1706452bc5c3f26a7e",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手の状況変化に対する反応と面白がり",
+      "review_note": "何が増加したかは親投稿不在のため不明",
+      "evidence_quote": "増えててワロタw",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103148791497031685",
+      "source_id": "x-archive-001",
+      "text_sha256": "859f8eb9b2d64f589e75a349bb75b945f17efa83ee96f4fe195d81e24094d1ca",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手への冗談交じりの否定・返答",
+      "review_note": "会話文脈が欠落しているため具体的な対象は不明",
+      "evidence_quote": "そんな大きなタマタマはもってないよー。",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103236669933727744",
+      "source_id": "x-archive-001",
+      "text_sha256": "79d534802cd8d4287cb9a659b013fef25486ec2c9e6974a7017402d699d0d2c4",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "特定の人物と相手の関係性についての質問",
+      "review_note": "返信IDを持たない冒頭メンション投稿",
+      "evidence_quote": "宇井さんってお知り合いじゃなかったでしたっけ?",
+      "context_status": "mention_without_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103419139635343360",
+      "source_id": "x-archive-001",
+      "text_sha256": "d4eca9d4c34fd02518e5cf4469ba65ab51a5ad55e23eaa1c869e1b383107ea93",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "society",
+        "life"
+      ],
+      "speech_act": "ニュースの引用に伴う危険運転被害の共有",
+      "review_note": "自身の自動車または車両運転時の実体験",
+      "evidence_quote": "後ろからすんごい勢いで抜いてったやついて危なかったわ",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103443760438947840",
+      "source_id": "x-archive-001",
+      "text_sha256": "0180e22b6c4d9a1b403f558f59d8529276849b8db40df428214e27926b07a300",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手の取り組みに対する励ましと肯定",
+      "review_note": "相手の行動を評価するポジティブな返信",
+      "evidence_quote": "出来るとこまででもやってるのがえらいぞ！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103527558107213825",
+      "source_id": "x-archive-001",
+      "text_sha256": "a77e37ff53ed60f66f32c03a4d2bc02e2d7d2b2fc6f5cbddef4885c38f7b43b5",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "親しい相手に対する冗談交じりの挑発",
+      "review_note": "飴と鞭を踏まえたからかいと思われるが前後の会話は不在",
+      "evidence_quote": "飴の次は、わかるよな？",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103581809374244864",
+      "source_id": "x-archive-001",
+      "text_sha256": "f67ccce673c6b4b779eef140c492fca4fcf146fac11810810c45759b79dee00d",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "体調不良・作業効率低下の原因についての自己分析",
+      "review_note": "気圧変化と自身の調子の関係を推測",
+      "evidence_quote": "今日ちょっとパフォーマンス低いなぁ",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103589530521616384",
+      "source_id": "x-archive-001",
+      "text_sha256": "6aa8357fa3d321dec77fbb2fb5602ec2528ede55a54d5debc36854b9d85652b6",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "翌日の気象情報の共有と確認",
+      "review_note": "気温と降水についての見解",
+      "evidence_quote": "明日はちと寒いけど、雨は降らないらしい。",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103619200885485569",
+      "source_id": "x-archive-001",
+      "text_sha256": "20a9e2fb8c7df0680c4d873bf1e1e1dc885ea82957f96be7958dc6f335a3eea6",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "動作確認のためのテスト投稿",
+      "review_note": "短文によるテスト発信",
+      "evidence_quote": "テスト！",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103619368284352512",
+      "source_id": "x-archive-001",
+      "text_sha256": "abb794d49c8eb61ff5a1e6b1e800fa5c1bd126383493596110e6d9e31c709f39",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "動作確認のためのテスト追跡投稿",
+      "review_note": "返信先IDはあるがコンテキストに不在",
+      "evidence_quote": "テスト2",
+      "context_status": "parent_available",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103620156624789504",
+      "source_id": "x-archive-001",
+      "text_sha256": "a48d7a22833bd7f422d94b715b143b92195320a9ffe3e8c729fbfe13302b4c0f",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "動作確認のための再テスト投稿",
+      "review_note": "返信先IDはあるがコンテキストに不在",
+      "evidence_quote": "再度てすと",
+      "context_status": "parent_available",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103641509771898880",
+      "source_id": "x-archive-001",
+      "text_sha256": "5391fe1c58b72125f1bbe97b55b2ef849f1f03f60065d01cec8d1977cf6f6efe",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "タンデムでの外出予定と花粉症への言及",
+      "review_note": "親投稿がコンテキストにないため同行者や目的地の詳細は不明",
+      "evidence_quote": "今回はタンデムで行きます！二人とも花粉症なのに…",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103792748690202624",
+      "source_id": "x-archive-001",
+      "text_sha256": "589352289cac5fc12211b82607ba73de124a5dfaabce170c77aa26a48e72d657",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "髭剃り後の肌寒さについての感覚吐露",
+      "review_note": "日常の身支度に関するつぶやき",
+      "evidence_quote": "髭剃ると顔さむい…",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103880629354033152",
+      "source_id": "x-archive-001",
+      "text_sha256": "52a639cbe0a0db315fa4ffbfdf4c1769d6ded246eaf54918963d4aa1336b2d9d",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "花粉症の症状に対する強い苛立ちの吐露",
+      "review_note": "誇張した感情的表現による日常の不満",
+      "evidence_quote": "花粉ｺﾛｽｿﾞｯ",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103904214944628738",
+      "source_id": "x-archive-001",
+      "text_sha256": "c9c1ab2bf475cd8efd4ec54b97b90eff8538f08b00ce2d516cd2162bbc14ff7d",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "花粉に負けて症状が出たことの報告",
+      "review_note": "直前の花粉への対抗に対する敗北のユーモラスな報告",
+      "evidence_quote": "敢えなく返り討ちに合いますた…ぐずー・x・",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103939508402176000",
+      "source_id": "x-archive-001",
+      "text_sha256": "45ea5610a0d487bf1b1c8e2515f69b78fbd9694f6ff8eb605bff07eda095c7ba",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "thinking",
+        "society"
+      ],
+      "speech_act": "診断結果への言及および人物を能力で評価する言葉への苦言",
+      "review_note": "診断メーカーの結果をきっかけに自身の考えを述べている",
+      "evidence_quote": "他人を指して、使えるとか使えない、っていう言い方、おにいさんは好きじゃないなあ",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103963337493110784",
+      "source_id": "x-archive-001",
+      "text_sha256": "a63a440ead0630026555c3144900e677c9ce16cd77348b47365b66bde35c115a",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life",
+        "society"
+      ],
+      "speech_act": "未完了業務の報告書作成に対する苦痛の吐露",
+      "review_note": "業務プロセスへの不満",
+      "evidence_quote": "完了してない仕事の、完了報告書を書かされるの、ほんと苦痛…。",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1103963894584733696",
+      "source_id": "x-archive-001",
+      "text_sha256": "9dcba39438ea85bb4b636cb2d61b51804255616cd8f7061d814ff956f63ae599",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life",
+        "society"
+      ],
+      "speech_act": "未完了報告書作成の困難さについての補足説明",
+      "review_note": "P024への自己返信と見られるが親投稿IDは未指定扱い",
+      "evidence_quote": "事実として記載することが、本当にまだどうなるか分からない状態のことばかり。",
+      "context_status": "parent_available",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1104005777402912768",
+      "source_id": "x-archive-001",
+      "text_sha256": "b5c29432da50cffa1bc7e5af2d9940038a3561fac089216bca59143f99a83957",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "労いへの感謝と相手の状況への共感・冷や汗の表現",
+      "review_note": "相手の話した内容自体はコンテキスト不在のため不明",
+      "evidence_quote": "それは聞いてるだけで冷や汗出ちゃう",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1104006115535142912",
+      "source_id": "x-archive-001",
+      "text_sha256": "ebbaff8260d88efc4505c119867962a12e83d445dd1ec3418ec12663e7faa23e",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "警備会社の巡回前に退社することの宣言",
+      "review_note": "警備をゴリラとユーモラスに表現しつつ感謝を添えている",
+      "evidence_quote": "そろそろ会社から出ないと怒れるゴリラが侵入してくる。",
+      "context_status": "standalone",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1104018709977264128",
+      "source_id": "x-archive-001",
+      "text_sha256": "7288269e12cc11274e1180251093720b111b3d85af5ffa49e4c5449b21996620",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life",
+        "thinking"
+      ],
+      "speech_act": "気圧変化への耐性に関する私見の返答",
+      "review_note": "低気圧が気にならない人もいるという見解",
+      "evidence_quote": "低気圧でも関係ないぜ、って人はたくさんいると思うー",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1104024276921774085",
+      "source_id": "x-archive-001",
+      "text_sha256": "e4279226e3d484b9a61c870339ccc40ca95b054fe82373faa452c0b6549ad82f",
+      "review_status": "ai_classified",
+      "authorship": "pasted",
+      "theme_confirmed": [
+        "society",
+        "life"
+      ],
+      "speech_act": "防犯上の注意点に関する他者投稿の拡散",
+      "review_note": "第三者のツイートのリポスト",
+      "evidence_quote": "母から「1人で帰るときは鍵を手の平に隠して家に近づき",
+      "context_status": "repost_external",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1104269491276410880",
+      "source_id": "x-archive-001",
+      "text_sha256": "6e3e0d9e53686ba06cde887daa407377df369b73a2adcf1dd3817231a8e231d9",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "擬音を用いた短い挨拶的返信",
+      "review_note": "鼻をすする音を模した花粉症関連のやり取りと見られるが前後は不明",
+      "evidence_quote": "ずびびー！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-2fccef6351d4d953",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 6741,
+          "candidatesTokenCount": 3269,
+          "totalTokenCount": 14256,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 6741
+            }
+          ],
+          "thoughtsTokenCount": 4246,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-11-30T02:21:06.073249+00:00",
+        "prompt_sha256": "c8d82f1fb05e002be7b9a9c751147244682a8a6c661fa6b236e4537ec72eb1ad",
+        "input_sha256": "a039ac0a59f972b7f646dd8bada62e2fa40219025aec06a80dd4f32f497a194d",
+        "base_commit": "4075585b0bab57525bc9746b40ed021750d0464d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/46340194527",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    }
+  ],
+  "remaining": 18858
+}
