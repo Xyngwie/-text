@@ -12,13 +12,13 @@
 - 日時は入力の明示日時を使用。相対表現や並び順から日付・事件・動機を補わない。
 - 法律・技術・ニュースへの本人の主張と検証済み事実を区別。質問は支持ではない。
 - 不明点を unknown として処理してよい。同じ投稿を際限なく再試行しない。
-- 対象ごとに本文の短い引用を根拠として付ける。原文にない語は引用しない。
+- 対象ごとに、その投稿の evidence_candidates から分類を支える箇所を1つ選び、候補IDだけを evidence_id に入れる。他の投稿の候補IDや引用文そのものは返さない。引用文はスクリプトが原文から取り出す。
 - 「・x・を当時気に入って使っていた」「当時DISCASなどで映画をよく見ていた」は本人の回想。各投稿の感情や映画の取得方法をそこから確定しない。
 
 JSONだけを返してください。トップレベルは reviews, observation, observation_post_ids の3項目です。
 
 reviews はtargetsと同じID集合の配列。各項目は次の7項目だけです：
 post_idにはtargetsの短い識別子（P001など）をそのまま返します。長いX投稿IDを推測・生成しません。元の投稿IDへの変換はスクリプトが行います。
-post_id（文字列）, authorship, themes（文字列配列）, speech_act（具体的な発話の働き）, note（解釈の留保）, evidence_quote（原文の短い部分）, context_status（standalone / parent_available / missing_parent / mention_without_parent / repost_external のいずれか）。
+post_id（文字列）, authorship, themes（文字列配列）, speech_act（具体的な発話の働き）, note（解釈の留保）, evidence_id（その投稿に属する候補ID。例：P001-E1）, context_status（standalone / parent_available / missing_parent / mention_without_parent / repost_external のいずれか）。
 
 observation は300文字以内、1〜2文の具体的な観察です。observation_post_ids はその根拠となるtargetsのIDを1〜3個。著者性の不確かな発言を本人の確定的な特徴へ変換しないでください。
