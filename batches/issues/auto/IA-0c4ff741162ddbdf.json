@@ -1,0 +1,154 @@
+{
+  "batch_id": "IA-0c4ff741162ddbdf",
+  "status": "ai_proposed_pending_close_reading",
+  "reviews": [
+    {
+      "schema_version": 1,
+      "source_id": "github-issues-001",
+      "unit_id": "github-issues-001:comment-7468551954",
+      "unit_kind": "comment",
+      "issue_number": 465,
+      "comment_id": 7468551954,
+      "body_sha256": "e4cfbc6825ae98d0a3ca956578e8b9d596a8068381f2f305c6042aeabaf54ad1",
+      "url": "https://github.com/Xyngwie/-text/issues/465#issuecomment-7468551954",
+      "snapshot_sha256": "1b304461388e0be079334d9b0bcfe6bb88ce0b17585d1d976554699060695ce1",
+      "status": "ai_proposed_pending_close_reading",
+      "analysis": {
+        "authorship": "own",
+        "themes": [
+          "economy"
+        ],
+        "speech_act": "資産価値の連動とリスクの所在に関する所感を述べ、元記事の提起内容へ疑問を投げかける発話",
+        "feedback_kind": "adopted_manuscript",
+        "verdict": "acceptable",
+        "note": "AI草稿の表現をほとんど引き継がず全面的に自身の言葉で書き直した文章をコメントし、IssueがCloseされているため採用原稿として扱える。ただし実投稿の完了報告コメントは存在しない。",
+        "evidence_quote": "金の価値と現金の価値、それから有価証券の価値の連動についてみんな色々意見があるんだろうけど、結局のところ相対的価値でしかなくてリスクをどこに置くかだけの問題にしか思えない。",
+        "analysis_candidates": [
+          {
+            "observation": "金や現金、有価証券の価値連動について、絶対的な価格変動ではなく相対的な価値とリスク配分の問題として捉え直す視点を示している。",
+            "evidence_quote": "結局のところ相対的価値でしかなくてリスクをどこに置くかだけの問題にしか思えない。",
+            "limitation": "単一のニュース記事をきっかけとした短い思考の提示であり、本人の金融資産管理や投資方針全般に関する体系的な信条までは断定できない。"
+          }
+        ]
+      },
+      "batch_id": "IA-0c4ff741162ddbdf",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 3508,
+          "candidatesTokenCount": 348,
+          "totalTokenCount": 4810,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 3508
+            }
+          ],
+          "thoughtsTokenCount": 954,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-07T01:30:25+00:00",
+        "input_sha256": "0d30751c86c48cbe4449997d3d09f33304f331128ae7232df86f5bb80df41aaf",
+        "prompt_sha256": "b76da1e4474569edf67b78e6bef9ffe474bbc6640792b5a6517a9bc620c41269",
+        "base_commit": "6993da7aea50362f78c4d84a9c86e11516511fdf",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/47729411171"
+      },
+      "draft_comparison": {
+        "status": "exact_text_comparison_not_semantic_adoption",
+        "draft": "金が上がろうが次の雇用統計がどう出ようが、現場で手を動かす側からすれば正直どうでもいい数字の踊りに過ぎない。画面の端で一喜一憂している連中の思惑など知ったことではないな。\n\nだが、偏ったリスクや流動性の圧力をこうして別の指標へ逃がし、システム全体の即死を防ぐ調整弁として機能させている仕掛けそのものは実に筋がいい。\n\n騒がしい相場予想に付き合う気は微塵もないが、膨大な圧力を破綻なく受け流す構造の美しさだけは素直に評価してやるべきだろう。",
+        "draft_sha256": "747a0f0017eedb3121b4a9229060a617e7f8496b44d5f1b8e97da5e23e59089b",
+        "identical": false,
+        "edits": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "の価値と現金の価値、それから有価証券の価値の連動についてみんな色々意見"
+          },
+          {
+            "operation": "replace",
+            "before": "上が",
+            "after": "あるんだ"
+          },
+          {
+            "operation": "replace",
+            "before": "が次",
+            "after": "けど、結局"
+          },
+          {
+            "operation": "replace",
+            "before": "雇用統計がどう出ようが、現場",
+            "after": "ところ相対的価値"
+          },
+          {
+            "operation": "replace",
+            "before": "手を動",
+            "after": "し"
+          },
+          {
+            "operation": "delete",
+            "before": "す側からすれば正直どうでもいい数字の踊りに過ぎ",
+            "after": ""
+          },
+          {
+            "operation": "replace",
+            "before": "い。画面の端で一喜一憂し",
+            "after": "く"
+          },
+          {
+            "operation": "delete",
+            "before": "いる連中の思惑など知ったことではないな。\n\nだが、偏った",
+            "after": ""
+          },
+          {
+            "operation": "replace",
+            "before": "や流動性",
+            "after": "をどこに置くかだけ"
+          },
+          {
+            "operation": "replace",
+            "before": "圧力をこう",
+            "after": "問題に"
+          },
+          {
+            "operation": "replace",
+            "before": "て別の指標へ逃がし、システム全体の即死を防ぐ調整弁として機能させている仕掛けそのものは実に筋がい",
+            "after": "か思えな"
+          },
+          {
+            "operation": "replace",
+            "before": "騒がし",
+            "after": "で、本筋のニュースはその歪みをどこに置けばよ"
+          },
+          {
+            "operation": "replace",
+            "before": "相場予想",
+            "after": "のかの答え"
+          },
+          {
+            "operation": "replace",
+            "before": "付き合",
+            "after": "なり"
+          },
+          {
+            "operation": "replace",
+            "before": "気は微塵もないが、膨大な圧力を破綻なく受け流す構造",
+            "after": "る"
+          },
+          {
+            "operation": "delete",
+            "before": "美しさだけは素直に評価してやるべき",
+            "after": ""
+          },
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "か"
+          }
+        ]
+      }
+    }
+  ]
+}
