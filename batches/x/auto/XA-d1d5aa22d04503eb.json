@@ -1,0 +1,1252 @@
+{
+  "batch_id": "XA-d1d5aa22d04503eb",
+  "stage": 2,
+  "status": "ai_classified_not_owner_confirmed",
+  "count": 30,
+  "observation": "対象期間中は現場での土地境界立ち会いなどの仕事報告の一方で、『ディビジョン2』等のゲーム配信やプレイスタイルに関する言及が多く見られる。",
+  "observation_post_ids": [
+    "1121747486370983936",
+    "1121946113194352641",
+    "1122038092930506752"
+  ],
+  "source_ids": [
+    "x-archive-001"
+  ],
+  "context_post_ids": [
+    "x-archive-001:1121583634459140101",
+    "x-archive-001:1122315326694121472"
+  ],
+  "provenance": {
+    "provider": "Gemini",
+    "requested_model": "auto",
+    "selected_model": "gemini-3.8-flash",
+    "model_version": "gemini-3.8-flash",
+    "usage": {
+      "promptTokenCount": 8466,
+      "candidatesTokenCount": 3230,
+      "totalTokenCount": 11696,
+      "promptTokensDetails": [
+        {
+          "modality": "TEXT",
+          "tokenCount": 8466
+        }
+      ],
+      "serviceTier": "standard"
+    },
+    "executed_at": "2026-12-13T01:58:54.133241+00:00",
+    "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+    "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+    "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+    "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+    "execution_actor": "Xyngwie",
+    "executor": "github-actions"
+  },
+  "reviews": [
+    {
+      "post_id": "1121600873858097152",
+      "source_id": "x-archive-001",
+      "text_sha256": "3dc798656955f5953b785ec8d4523b3ab29eefe5ea4f44222653328e206d7f09",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "現場作業の一区切りと寒さの体感を報告する発話",
+      "review_note": "業務内容の詳細や勤務先は不明",
+      "evidence_quote": "現場一個目終わりー。",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121617989780946945",
+      "source_id": "x-archive-001",
+      "text_sha256": "90a450b0602ef7bc072ea4047ff085f72366351b1183fbc08d6b01957f00a338",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手の提案に応じつつドライブを提案する発話",
+      "review_note": "返信先の元発言が欠落",
+      "evidence_quote": "あてのないドライブでもしようかー",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121618612018503680",
+      "source_id": "x-archive-001",
+      "text_sha256": "e77e9eb6355d9cd56b780dc34adc521fbf623034819093fbf4092fa2a230e804",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture"
+      ],
+      "speech_act": "映画の反響についての疑問と周囲の反応を述べる発話",
+      "review_note": "映画『アベンジャーズ』に関する言及",
+      "evidence_quote": "って映画、いつもより反響大きいのかな？",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121618846119391232",
+      "source_id": "x-archive-001",
+      "text_sha256": "1d94b0992ff4c7c2d7dcec7d4b74c15597b506931a988c60b040703a3b92092c",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "通信量や疲労などについて相手に理由を推測して尋ねる発話",
+      "review_note": "返信先不明のため何についての動画視聴か文脈限定できず",
+      "evidence_quote": "@rorororo_ror 動画見過ぎた？",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121619828995788800",
+      "source_id": "x-archive-001",
+      "text_sha256": "3817dc2daa54a317b7c732a44013af410a8b3bfeffc8b0fe4755bd590cc2f868",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "software",
+        "life"
+      ],
+      "speech_act": "Twitterの設定によるデータ消費抑制方法を画像付きで教示する発話",
+      "review_note": "返信先親投稿は欠落",
+      "evidence_quote": "@rorororo_ror Twitterの動画自動再生しないとこれぐらいで済むやで。",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121620841060397061",
+      "source_id": "x-archive-001",
+      "text_sha256": "fc842cb57c8ac077e4a51eb67650837b9c9406abfc7114012fc3a6e48f1eb5b2",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "culture"
+      ],
+      "speech_act": "相手への返信として冗談の推測を述べセルフツッコミを入れる発話",
+      "review_note": "文脈となる返信先投稿が欠落",
+      "evidence_quote": "@HIDE_331 つまり最後はセンター争いの総選挙だな！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121621361774870528",
+      "source_id": "x-archive-001",
+      "text_sha256": "4238b01bc058d4327f8b3dd9076baee3c6ac6ed862a849dce30d205de616fb3a",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games",
+        "life"
+      ],
+      "speech_act": "銃の知識の獲得を共有し今後のサバゲでの使用を宣言する発話",
+      "review_note": "サバイバルゲームの愛銃に関する言及",
+      "evidence_quote": "サバゲでのメインウェポンだったり愛着があるので、",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121621759617146880",
+      "source_id": "x-archive-001",
+      "text_sha256": "deb6b253eb85a5aaf12d948c2e500e81b54b053e69fc29698d981c4f1037d781",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life",
+        "software"
+      ],
+      "speech_act": "データ通信制限対策を相手に勧める発話",
+      "review_note": "P005からの会話の続きとみられるが親投稿は欠落",
+      "evidence_quote": "@rorororo_ror プランにもよるだろうけど、毎月制限ギリギリならお試しあれー。",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121627995100172289",
+      "source_id": "x-archive-001",
+      "text_sha256": "c15ba736c5b4a3201edac08030a663dc9e834bde475a4f5bff330ca32832e0b9",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "出費を気にせず楽しむよう相手を後押しする発話",
+      "review_note": "返信先の具体的な相談内容は不明",
+      "evidence_quote": "@kanon1522 それくらいの出費は気にせず、",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121670890620510209",
+      "source_id": "x-archive-001",
+      "text_sha256": "982807aae3b939f6a6aa46a02c0edc531f4473f427d7b7a2879c4bd42648801e",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "ゲーム内の敵衛生兵への対処法を相手にアドバイスする発話",
+      "review_note": "対象ゲームの具体名は投稿内に未記載（文脈からFPS/TPS系と推測される）",
+      "evidence_quote": "グレネード投げてカバーから追い出すと良いぞ。",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121671339545202689",
+      "source_id": "x-archive-001",
+      "text_sha256": "3fa84e8fbd5e4ae3060e79526b85f72cfeb8f895b838b3dbec0e14854681eb96",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "ゲーム内での自身の反射的なプレイスタイルを自嘲気味に共有する発話",
+      "review_note": "単独投稿でのゲームプレイ状況報告",
+      "evidence_quote": "最近、LMGのプローンしてる奴と衛生兵には脊髄反射のごとく爆弾投げつけてる気がするw",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121674542168981510",
+      "source_id": "x-archive-001",
+      "text_sha256": "9d7d69a9d7527e1ffc6d5984d90ffe437f7e9936f2a26ca8d9304d327ea71c0a",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手の行動や状況に対して羨ましさを表す短い発話",
+      "review_note": "返信先欠落のため何に対して「ずるい」と言っているか不明",
+      "evidence_quote": "@itoken_poi ずるい！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121678686300692481",
+      "source_id": "x-archive-001",
+      "text_sha256": "f81352d21ee7c4c346b5fc459c86539ec1415aac07448f80af7320874c8d8234",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "food",
+        "life"
+      ],
+      "speech_act": "夕食に温かいものを食べたいという希望をつぶやく発話",
+      "review_note": "日常のつぶやき",
+      "evidence_quote": "今夜はあったかーいもの食べたいな…",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121700208008503297",
+      "source_id": "x-archive-001",
+      "text_sha256": "a45853d450a2e8b8f51e660ca696e52ffa2f8918bc69ba26972bb8a1ef31eb98",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "過去のキャンセルを理由に様子見する姿勢を述べる発話",
+      "review_note": "何についての集まりや約束かは具体的に記載なし",
+      "evidence_quote": "何度もドタキャンかましてもうてるので、",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121703855622746112",
+      "source_id": "x-archive-001",
+      "text_sha256": "8a6cccc213fbf5455e96416a580a89a2f1c21b82554e09b1c96207abb40a9e0b",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "オンラインゲームでの合流・参加方針を相手に伝える発話",
+      "review_note": "返信先欠落",
+      "evidence_quote": "@HIDE_331 こっちがオンでそちらから入れるならいつでも入ってきて大丈夫す！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121704206157533184",
+      "source_id": "x-archive-001",
+      "text_sha256": "6b8b8a073c118524f1ed19211547b7a29ac648fc9bd57a9dbb92222cd326d4a3",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "相手からの言葉や対応に対して感謝を伝える発話",
+      "review_note": "返信先の文脈が欠落",
+      "evidence_quote": "ありがてえ…。",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121705505963909125",
+      "source_id": "x-archive-001",
+      "text_sha256": "e5732049ce3eab0be3985d74db222be2da4641c9aa8bc8f07bc1ba8badd12ce9",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "残業や仕事への従事の必要性を述べる発話",
+      "review_note": "日常の業務に関するつぶやき",
+      "evidence_quote": "とりあえず今日も仕事しないと帰れまテン",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121747486370983936",
+      "source_id": "x-archive-001",
+      "text_sha256": "43bb3d1fe4cee26e2bae074ba7d5685165faefa4166ff4bc67accf95c411756d",
+      "review_status": "ai_classified",
+      "authorship": "mixed",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "PS4からのゲーム配信開始を自動生成テキストで通知する発話",
+      "review_note": "ゲームタイトル『ディビジョン2』の配信通知",
+      "evidence_quote": "PlayStation 4からブロードキャストを始めました！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121795851079131136",
+      "source_id": "x-archive-001",
+      "text_sha256": "97485da46b3a97335fadc949ddbb6ea6294e296599cd3ac900fc0cf7fd10e28c",
+      "review_status": "ai_classified",
+      "authorship": "mixed",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "配信開始通知に挑戦内容の短い文言を付記して共有する発話",
+      "review_note": "『ディビジョン2』のcp3挑戦配信",
+      "evidence_quote": "#PS4live (ディビジョン2) 　cp３に挑戦してみよう live at https://t.co/nL8zzrs8W2",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121914874571837441",
+      "source_id": "x-archive-001",
+      "text_sha256": "38c33a1cd91107cd1ec95483007142ace79f4f4ce89ceee8e4e5dc8412e0b2b9",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "相手のゲーム内ロード速度の速さに羨望や悔しさを表す発話",
+      "review_note": "返信先の親投稿が欠落",
+      "evidence_quote": "テト氏だけファストトラベルめちゃ早に…！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121915285525544960",
+      "source_id": "x-archive-001",
+      "text_sha256": "cfaedbd9401a8ecc5a0225e2097634353d0aab303d9729013026ee08e73802a6",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "当日を乗り切れば休日になることへの期待と意気込みを述べる発話",
+      "review_note": "仕事や予定の区切りに関するつぶやき",
+      "evidence_quote": "今日を乗り切ればお休み！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121915516895948800",
+      "source_id": "x-archive-001",
+      "text_sha256": "70f7ef03f0136ae2693984120d89ba2fb06e782a35039f51e63e7fc2ad0beea2",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games",
+        "life"
+      ],
+      "speech_act": "相手が導入したもの（SSD等と推測される）の使用感の共有を強く求める発話",
+      "review_note": "返信先の文脈が欠落",
+      "evidence_quote": "@rorororo_ror 使用感教えろください！",
+      "context_status": "missing_parent",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121946113194352641",
+      "source_id": "x-archive-001",
+      "text_sha256": "330bc043439c892eb25c40b6c13e220de8f1f2e17872d90e702c134d0ce0a5fb",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "土地境界の立ち会い確認の完了と午前業務終了を報告する発話",
+      "review_note": "業務の具体的な作業内容に言及",
+      "evidence_quote": "土地境界の立ち会い確認、スムーズに完了～。",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1121948214607798277",
+      "source_id": "x-archive-001",
+      "text_sha256": "accf4ea0103db5cc15f38ba0546bc27f142685289fcfdaabbf494f1e37dbcf18",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "thinking"
+      ],
+      "speech_act": "外部投稿の引用に対して強い共感を示す発話",
+      "review_note": "引用先投稿の内容は未検証",
+      "evidence_quote": "わかりみ！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122023673794138112",
+      "source_id": "x-archive-001",
+      "text_sha256": "e5291aa59cdd48da6ff24438e65d6d771e2129af2d8c29567e5184a2c3276e34",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "雷の発生に対して興奮した叫びを上げる発話",
+      "review_note": "天候に対する突発的な感嘆",
+      "evidence_quote": "FUOOOOO　雷Yeah！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122038092930506752",
+      "source_id": "x-archive-001",
+      "text_sha256": "aa44c4806c474cdc7a2cf62523bc24ae4b33cdcf91af2229b905ebe49558479e",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "ゲーム内でのソロ活動予定を迷いながらつぶやく発話",
+      "review_note": "『ディビジョン2』のゲーム内要素に言及",
+      "evidence_quote": "今日のソロ活動は何しようかなあ…プロジェクトか懸賞金か…",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122038752040194049",
+      "source_id": "x-archive-001",
+      "text_sha256": "9f88a58fb01b45472b493e8dacfd0b53a96c0ac15509d23fa2847de905721c6f",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "ゲームシステムの仕様に関する伝聞情報を共有する発話",
+      "review_note": "ギアスコア最適化に関する伝聞情報",
+      "evidence_quote": "ギアスコアは一番低い部分を最適化して底上げするとあがるらしい。",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122039100674961408",
+      "source_id": "x-archive-001",
+      "text_sha256": "5b06ebcd457f30a8b5df9df118b0e05367a548a7b98dc0ff561e07161efe2749",
+      "review_status": "ai_classified",
+      "authorship": "own",
+      "theme_confirmed": [
+        "life"
+      ],
+      "speech_act": "業務完了をもって連休の開始とみなしたい気持ちを冗談めかして問いかける発話",
+      "review_note": "休日の開始に関するつぶやき",
+      "evidence_quote": "業務自体は終わったので実質連休開始ですよね！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122066941751939074",
+      "source_id": "x-archive-001",
+      "text_sha256": "e30f8af0e2ab49587716da3f9213016f9cc3b439e58dc2b36fdc4ad894ee7131",
+      "review_status": "ai_classified",
+      "authorship": "mixed",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "PS4からのゲーム配信開始を自動生成テキストで通知する発話",
+      "review_note": "『ディビジョン2』のブロードキャスト通知",
+      "evidence_quote": "PlayStation 4からブロードキャストを始めました！",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    },
+    {
+      "post_id": "1122109379359019008",
+      "source_id": "x-archive-001",
+      "text_sha256": "0cb102ed9e2b0fc8045360442544b9b8db248530c2151946e28f239e7f1e2680",
+      "review_status": "ai_classified",
+      "authorship": "mixed",
+      "theme_confirmed": [
+        "games"
+      ],
+      "speech_act": "ゲームのスクリーンショットを添付しNPCの様子にコメントする発話",
+      "review_note": "PS4shareによる画像投稿",
+      "evidence_quote": "ランディー伍長は相変わらずランディーしておられる・・・ #PS4share https://t.co/aDtSOeKfdQ",
+      "context_status": "standalone",
+      "batch_id": "XA-d1d5aa22d04503eb",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 8466,
+          "candidatesTokenCount": 3230,
+          "totalTokenCount": 11696,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 8466
+            }
+          ],
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-13T01:58:54.133241+00:00",
+        "prompt_sha256": "9af5c5f73369f86cf462fd7fe1d111f574f56bb35d9863351373b320ae7ba4c4",
+        "input_sha256": "4f6d69e713ad0669f45169afe29d97ad4e79d18516c68934897888a55b3c8857",
+        "base_commit": "4211c7d8f8ffec7cc904633b761eab4c0ee1b74d",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49053871701",
+        "execution_actor": "Xyngwie",
+        "executor": "github-actions"
+      }
+    }
+  ],
+  "remaining": 18138
+}
