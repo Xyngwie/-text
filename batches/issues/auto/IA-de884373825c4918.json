@@ -1,0 +1,95 @@
+{
+  "batch_id": "IA-de884373825c4918",
+  "status": "ai_proposed_pending_close_reading",
+  "reviews": [
+    {
+      "schema_version": 1,
+      "source_id": "github-issues-001",
+      "unit_id": "github-issues-001:comment-7697978863",
+      "unit_kind": "comment",
+      "issue_number": 499,
+      "comment_id": 7697978863,
+      "body_sha256": "1a442f47c06835ecb27e47780790d68928060445cbe0723d1c13eeebc0ec4cbb",
+      "url": "https://github.com/Xyngwie/-text/issues/499#issuecomment-7697978863",
+      "snapshot_sha256": "37aa3635818b93fa1b30ce22f1d24d0e7b865aa9860df57fdbf86f7149b02e13",
+      "status": "ai_proposed_pending_close_reading",
+      "analysis": {
+        "authorship": "mixed",
+        "themes": [
+          "economy",
+          "food"
+        ],
+        "speech_act": "確定原稿の提示",
+        "feedback_kind": "adopted_manuscript",
+        "verdict": "acceptable",
+        "note": "AI初稿をベースにしながらも、語尾の「ね」「だな」や重複感のある文を削除して確定文としてコメントしている。Issueはクローズされているが、実投稿の明示的な報告コメントはないため未投稿扱い。",
+        "evidence_quote": "決済インフラを押さえた国際ブランドの価格決定権という核心にきちんと目を向け、現場の歪みを是正しようとする動きには素直に拍手を送りたい。",
+        "analysis_candidates": [
+          {
+            "observation": "初稿の「素直に拍手を送りたいね」から親しげな終助詞「ね」を除去し、また「極めて筋がいい」を削って「〜動きには素直に拍手を送りたい。」と落ち着いた文末に整えている。",
+            "evidence_quote": "現場の歪みを是正しようとする動きには素直に拍手を送りたい。",
+            "limitation": "語尾「ね」全般を避けているのか、本件の文脈で過度にくだけた口調を控えただけなのかは本件のみから判断できない。"
+          },
+          {
+            "observation": "初稿末尾にあった「こういう足元の構造に風穴を開ける試みには大賛成だな。」を丸ごと削除し、「市場として極めて健全だ。」を締めの文としている。",
+            "evidence_quote": "インフラへの対価は当然認めつつも、逃げ場のない力関係で押し付けられた条件を改めるのは市場として極めて健全だ。",
+            "limitation": "同趣旨の繰り返しを省く簡潔さの推敲か、感情的・独白調の「大賛成だな」という表現を避けたのかはこの差分だけでは確定できない。"
+          }
+        ]
+      },
+      "batch_id": "IA-de884373825c4918",
+      "provenance": {
+        "provider": "Gemini",
+        "requested_model": "auto",
+        "selected_model": "gemini-3.8-flash",
+        "model_version": "gemini-3.8-flash",
+        "usage": {
+          "promptTokenCount": 3173,
+          "candidatesTokenCount": 498,
+          "totalTokenCount": 4505,
+          "promptTokensDetails": [
+            {
+              "modality": "TEXT",
+              "tokenCount": 3173
+            }
+          ],
+          "thoughtsTokenCount": 834,
+          "serviceTier": "standard"
+        },
+        "executed_at": "2026-12-15T05:44:59+00:00",
+        "input_sha256": "9a9b3208ffcc06fb62896cdb1c0cd935f3c94701c1061243eee66447aeff5c6c",
+        "prompt_sha256": "b76da1e4474569edf67b78e6bef9ffe474bbc6640792b5a6517a9bc620c41269",
+        "base_commit": "9911dc05e5ee1468e43fef10804e8703b0079f10",
+        "workflow_run_url": "https://github.com/Xyngwie/-text/actions/runs/49473417277"
+      },
+      "draft_comparison": {
+        "status": "exact_text_comparison_not_semantic_adoption",
+        "draft": "薄利で踏ん張っている飲食店にとって、キャッシュレスの利便性と引き換えに吸い上げられる手数料はまさに死活問題だ。\n\n決済インフラを押さえた国際ブランドの価格決定権という核心にきちんと目を向け、現場の歪みを是正しようとする動きは極めて筋がいい。素直に拍手を送りたいね。\n\nインフラへの対価は当然認めつつも、逃げ場のない力関係で押し付けられた条件を改めるのは市場として極めて健全だ。こういう足元の構造に風穴を開ける試みには大賛成だな。",
+        "draft_sha256": "327112009cc4ede8ba7ed49bdac40c5ca79afde47c6ee22256a4aa9c7705b817",
+        "identical": false,
+        "edits": [
+          {
+            "operation": "insert",
+            "before": "",
+            "after": "に"
+          },
+          {
+            "operation": "delete",
+            "before": "極めて筋がいい。",
+            "after": ""
+          },
+          {
+            "operation": "delete",
+            "before": "ね",
+            "after": ""
+          },
+          {
+            "operation": "delete",
+            "before": "こういう足元の構造に風穴を開ける試みには大賛成だな。",
+            "after": ""
+          }
+        ]
+      }
+    }
+  ]
+}
