@@ -111,18 +111,18 @@
       },
       "semantic_classification_complete": false,
       "reviewed_posts": 64,
-      "ai_classified_posts": 4710,
-      "unreviewed_posts": 17688
+      "ai_classified_posts": 4740,
+      "unreviewed_posts": 17658
     }
   ],
   "post_count": 22462,
   "stage": 2,
   "status": "semantic_classification_in_progress",
   "reviewed_posts": 64,
-  "ai_classified_posts": 4710,
+  "ai_classified_posts": 4740,
   "owner_confirmation_inferred": false,
   "stage3": "manual_dialogue_only",
-  "unreviewed_posts": 17688,
-  "next_post_id": "x-archive-001:1130629645097848832",
+  "unreviewed_posts": 17658,
+  "next_post_id": "x-archive-001:1131025628273160193",
   "completeness": "Only supplied export; deleted or omitted posts and external context are not guaranteed."
 }
