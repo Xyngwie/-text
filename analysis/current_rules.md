@@ -4,13 +4,13 @@
 
 | 段階 | 現在の運用 |
 | --- | --- |
-| 1 原典と索引 | 出典・話者・本文を照合できる形で登録する |
-| 2 分類 | 会話原本は文脈を精査する。Xは5分間隔で最大30件ずつAI分類案を作る。IssueのAI分析案は精読のために保存する |
-| 3 判断・口調 | 本人との壁打ちと実例の精査で進める。正式版は v040。話の運び方の候補は [事例台帳](discourse_moves/README.md) で管理する |
-| 4 原稿と検証 | RSSから本人確認用Issueを1日1件作る（2026-11-30の本人決定。本人が確定文を自分の言葉で言い直す）。採否・修整・実投稿報告を集めて検証する。検証は [4-1〜4-4の手順](../docs/STAGE4_VALIDATION.md) に従う（4-2以降は本人承認待ち） |
+| 1 原典と索引 | 完了。出典・話者・本文を照合できる形で登録・保全 |
+| 2 分類 | 会話3原本は完了。X・Issueの定期自動分類は2026-12-27に一旦終了（手動実行のみ） |
+| 3 判断・口調 | 正式版 **v040**＋未統合資産をまとめた運用プロファイル（[consolidated_generation_profile.json](consolidated_generation_profile.json)）までで収集・分析を一旦完了 |
+| 実運用（X話題→提示→修整蓄積→投稿） | [X高インプレッション話題フロー](../docs/X_TREND_WORKFLOW.md)へ移行。高インプレッション話題から `x-trend-agent` Issueを提示し、本人の確定文コメント＋Closeで手直し差分を蓄積＆自動投稿（API有効化前は履歴保存＋手動投稿リンク提示） |
 
-RSSの実行時は [生成プロンプト](../prompts/rss_value_slide.md)、v040の判断ルールと校正例を読む。強度は原稿ごとに1.50〜2.50。ポーカーの切り口は試行値25％で検討し、題材との対応が弱ければ通常の書き方に戻る。投稿本文に実験枠の注記を付けず、未確認の点はIssueに示す。短編は [専用手順](../stories/README.md) で制作する。
+X話題生成時は [生成プロンプト](../prompts/x_trend_post.md)、`analysis/v040/decision_policy.json`、`analysis/v040/publication_pairs.json`、[統合運用プロファイル](consolidated_generation_profile.json) を読む。旧RSS生成（[rss_value_slide.md](../prompts/rss_value_slide.md)）と第4段階の毎日検証ループは停止済み。短編は [専用手順](../stories/README.md) で制作する。
 
-RSS草稿は、本人の確定本文を貼ってクローズすると採用、確定本文なしでクローズすると不採用。採用されたAI文は論旨への同意として扱い、口調は本人自身の発言や確認できる加筆・修整から読む。不採用はその草稿の採否を指す。実投稿は本人の別途報告で記録し、本人名義での公開は本人が管理する。X分類報告のクローズは整理として扱う。
+`x-trend-agent` Issueは、本人の確定本文をコメントしてクローズすると採用（修整差分を `data/publication_events.jsonl`・`data/x_trend_dispositions.jsonl`・`data/x_revision_diffs.jsonl` へ保存し、`X_AUTO_POST_ENABLED=true` 時は確定本文と完全一致するテキストをXへ自動投稿）、確定本文なしでクローズすると不採用（未投稿）。旧 `rss-agent` Issueは従来どおり手動コピー履歴のみを記録し、自動投稿しない。
 
 運用文書の改訂前の写しは [保管庫](../archive/docs-before-2026-11-28/README.md) にある。

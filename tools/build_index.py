@@ -197,14 +197,21 @@ def main():
     dump(progress_path, progress)
     analysis_path = OUT / 'analysis' / 'progress.json'
     analysis = json.loads(analysis_path.read_text(encoding='utf-8')) if analysis_path.exists() else None
-    stage4_summary = ('本人申告の実投稿18件を校正し、生成時の参照例を追加。[検証手順](docs/STAGE4_VALIDATION.md)を4-1〜4-4に分け、'
-                      '4-1の[基準値](analysis/stage4/baseline_20261129.md)（草稿328件、Close採用率26/72）を固定。4-2以降の未見検証は本人承認待ち。'
-                      if analysis and analysis.get('stage4_status') == 'owner_report_calibration_active_pending_prospective_validation'
-                      else 'RSS・Issue・確定ログ取込パイプライン実装済み、本人試行を継続中。'
-                      if analysis and analysis.get('stage4_status', '').startswith('pipeline_implemented')
-                      else '未着手。')
-    analysis_summary = (f"第3段階：分析継続中（{analysis['current_version']}）。[判断・口調の分析](analysis/README.md)。第4段階：{stage4_summary}"
-                        if analysis else '第3段階以降のテーマ横断プロファイルとニュース反応モデルは未完了。')
+    if analysis and analysis.get('stage4_status') == 'paused_transitioned_to_x_trend_workflow':
+        analysis_summary = (
+            f"第3段階：{analysis['current_version']}＋統合運用プロファイル（[consolidated_generation_profile.json](analysis/consolidated_generation_profile.json)）までで収集・分析を一旦終了（2026-12-27）。"
+            "[判断・口調の分析](analysis/README.md)。第4段階の毎日検証ループは停止し、"
+            "[X話題の実運用フロー](docs/X_TREND_WORKFLOW.md)（高インプレッション話題取得→投稿案提示→Close時手直し蓄積＆自動投稿）へ移行。"
+        )
+    else:
+        stage4_summary = ('本人申告の実投稿18件を校正し、生成時の参照例を追加。[検証手順](docs/STAGE4_VALIDATION.md)を4-1〜4-4に分け、'
+                          '4-1の[基準値](analysis/stage4/baseline_20261129.md)（草稿328件、Close採用率26/72）を固定。4-2以降の未見検証は本人承認待ち。'
+                          if analysis and analysis.get('stage4_status') == 'owner_report_calibration_active_pending_prospective_validation'
+                          else 'RSS・Issue・確定ログ取込パイプライン実装済み、本人試行を継続中。'
+                          if analysis and analysis.get('stage4_status', '').startswith('pipeline_implemented')
+                          else '未着手。')
+        analysis_summary = (f"第3段階：分析継続中（{analysis['current_version']}）。[判断・口調の分析](analysis/README.md)。第4段階：{stage4_summary}"
+                            if analysis else '第3段階以降のテーマ横断プロファイルとニュース反応モデルは未完了。')
     progress_md = [
         '# 分類の進捗', '',
         f'- 検出本人発言：{len(user_records):,}件。',

@@ -1,9 +1,7 @@
 name: Issue source classification and analysis proposals
 
 on:
-  schedule:
-    # Archive refresh runs at :43; analyze stored originals at :53.
-    - cron: '53 * * * *'
+  # Collection/analysis phase paused by owner decision (2026-12-27); manual dispatch only.
   workflow_dispatch:
     inputs:
       batch_size:

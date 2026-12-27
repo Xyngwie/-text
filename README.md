@@ -24,34 +24,34 @@
 
 ---
 
-## 4段階の作業構成と現在地
+## 作業段階の現在地（2026-12-27 収集・分析一旦終了 → X実運用へ移行）
 
 1. **第1段階：参照可能な索引（完了）**
    * 原本を `sources/<source_id>/` に固定し、全発言にID・話者・原文行番号・SHA-256ハッシュを付与。
-   * 登録済み原本の本文は変更しない。追加原本は [原本の追加手順](docs/ADDING_CONVERSATIONS.md) に従って別ソースとして登録する。
-2. **第2段階：文脈を読んだ意味分類（会話原本は完了 / X原本は自動進行中）**
+2. **第2段階：文脈を読んだ意味分類（会話3原本は完了 / X・Issue定期自動分類は一旦終了）**
    * 会話原本3件（`copilot-001`・`codex-dialogue-001`・`copilot-002`、計1,930件）は完了。
-   * X公式アーカイブ（`x-archive-001`、22,462件）は別台帳で管理し、5分間隔の自動分類が進行中（[X原本の自動分類](docs/X_CLASSIFICATION_ACTION.md)）。
-3. **第3段階：テーマ横断の判断・口調分析（進行中：現在 v040）**
+   * X公式アーカイブ（`x-archive-001`、22,462件）の定期分類は一旦終了（必要時のみ手動実行）。
+3. **第3段階：テーマ横断の判断・口調分析（v040＋統合プロファイルで一旦完了）**
    * 正式版は [analysis/README.md](analysis/README.md)（`v001`〜`v040` を上書きせず保全）。
-   * チャットに加え、[Issueでの第三段階壁打ち](docs/STAGE3_DIALOGUE_ACTION.md) でも暫定分析と本人確認を並行運用（正式版やRSS生成へは自動反映しない）。
-4. **第4段階：ニュース反応の試作・校正・検証（校正ループ稼働中）**
-   * [RSSエージェント運用手順](docs/RSS_AGENT.md) により26分野から1日1件を Issue 化（2026-11-30から。それ以前は最大6件）。
-   * 本人の採用・修整・不採用（Close）・実投稿申告を追記型台帳（[実投稿の取込手順](docs/PUBLICATION_FEEDBACK.md)）へ記録。採否・本人の修整・実投稿後の反応は、それぞれ確認できた範囲で評価する。
-   * 検証は [第4段階の検証手順](docs/STAGE4_VALIDATION.md) で 4-1 基準値／4-2 未見検証枠の事前登録／4-3 ブラインド比較／4-4 参照例の更新と反映確認 に分けて進める。4-1は [2026-11-29の基準値](analysis/stage4/baseline_20261129.md) で実施済み、4-2以降は本人承認待ち。
+   * 未統合だった話の運び方5型・表記辞書・11月精読・2025〜2026年X自然文体・既存修整履歴を [統合運用プロファイル](analysis/consolidated_generation_profile.json) へ集約。
+4. **実運用フェーズ：X高インプレッション話題の投稿案提示・手直し蓄積・自動投稿**
+   * 第4段階の毎日RSS検証ループ（4-2以降）は停止し、[X話題の実運用フロー](docs/X_TREND_WORKFLOW.md) へ移行。
+   * 公式 X API v2 で高インプレッション話題を取得 → `x-trend-agent` Issue提示 → 本人が確定文をコメントしてCloseすると、手直し差分を台帳へ蓄積し（有効化時は）そのままXへ自動投稿。本人コメントなしのCloseは不採用・未投稿。
 
 ---
 
-## 稼働中の自動ワークフロー（GitHub Actions）
+## 自動ワークフロー（GitHub Actions）
 
-| ワークフロー | 役割 | 詳細ドキュメント |
-|---|---|---|
-| `.github/workflows/x_classification.yml` | Xアーカイブの索引検証・AI第2段階分類（5分間隔・最大30件） | [docs/X_CLASSIFICATION_ACTION.md](docs/X_CLASSIFICATION_ACTION.md) |
-| `.github/workflows/rss_ai_agent.yml` | 26分野のRSS収集・投稿案Issue生成（1日1回・1件） | [docs/RSS_AGENT.md](docs/RSS_AGENT.md) |
-| `.github/workflows/import_rss_feedback.yml` | RSS Issueの本人コメント・Close採否・実投稿報告の取込 | [docs/RSS_AGENT.md](docs/RSS_AGENT.md) / [docs/PUBLICATION_FEEDBACK.md](docs/PUBLICATION_FEEDBACK.md) |
-| `.github/workflows/stage3_dialogue.yml` | 第3段階の問い出し・本人コメントへの暫定分析（毎時） | [docs/STAGE3_DIALOGUE_ACTION.md](docs/STAGE3_DIALOGUE_ACTION.md) |
-| `.github/workflows/archive_issue_comments.yml` | GitHub Issue上の本人コメント原典を文脈付きで保全 | [sources/github-issues-001/README.md](sources/github-issues-001/README.md) |
-| `.github/workflows/issue_analysis.yml` | 保全済みIssueコメントの分類・分析案を蓄積（毎時） | [analysis/november_consolidation/issue_analysis_operation.md](analysis/november_consolidation/issue_analysis_operation.md) |
+| ワークフロー | 状態 | 役割 | 詳細ドキュメント |
+|---|---|---|---|
+| `.github/workflows/x_trend_agent.yml` | 待機中（変数で有効化） | X高インプレッション話題の取得・投稿案Issue生成 | [docs/X_TREND_WORKFLOW.md](docs/X_TREND_WORKFLOW.md) |
+| `.github/workflows/x_trend_feedback_and_post.yml` | 稼働中 | `x-trend-agent` Issueの手直し差分蓄積・Close時X自動投稿（有効化時） | [docs/X_TREND_WORKFLOW.md](docs/X_TREND_WORKFLOW.md) |
+| `.github/workflows/archive_issue_comments.yml` | イベント時のみ | GitHub Issue上の本人コメント原典を文脈付きで保全 | [sources/github-issues-001/README.md](sources/github-issues-001/README.md) |
+| `.github/workflows/import_rss_feedback.yml` | 旧RSS用のみ | 既存の `rss-agent` Issueの手動コピー履歴・Close採否取込 | [docs/RSS_AGENT.md](docs/RSS_AGENT.md) |
+| `.github/workflows/x_classification.yml` | 定期停止（手動のみ） | Xアーカイブの索引検証・AI第2段階分類 | [docs/X_CLASSIFICATION_ACTION.md](docs/X_CLASSIFICATION_ACTION.md) |
+| `.github/workflows/rss_ai_agent.yml` | 定期停止（手動のみ） | 旧RSS収集・投稿案Issue生成 | [docs/RSS_AGENT.md](docs/RSS_AGENT.md) |
+| `.github/workflows/stage3_dialogue.yml` | 定期停止（手動のみ） | 旧第3段階の問い出し・壁打ち | [docs/STAGE3_DIALOGUE_ACTION.md](docs/STAGE3_DIALOGUE_ACTION.md) |
+| `.github/workflows/issue_analysis.yml` | 定期停止（手動のみ） | 旧IssueコメントのAI分類・分析案蓄積 | [analysis/november_consolidation/issue_analysis_operation.md](analysis/november_consolidation/issue_analysis_operation.md) |
 
 ---
 

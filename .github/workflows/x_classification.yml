@@ -1,8 +1,7 @@
 name: X archive stages 1 and 2
 
 on:
-  schedule:
-    - cron: '*/5 * * * *'
+  # Collection/analysis phase paused by owner decision (2026-12-27); manual dispatch only.
   workflow_dispatch:
     inputs:
       batch_size:

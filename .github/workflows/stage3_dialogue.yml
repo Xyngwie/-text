@@ -1,11 +1,8 @@
 name: Stage 3 dialogue with owner in Issues
 
 on:
-  schedule:
-    - cron: '11 * * * *'
+  # Collection/analysis phase paused by owner decision (2026-12-27); manual dispatch only.
   workflow_dispatch:
-  issue_comment:
-    types: [created, edited]
 
 permissions:
   contents: write

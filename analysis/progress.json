@@ -1,12 +1,12 @@
 {
   "stage": 3,
-  "status": "in_progress",
+  "status": "paused_collection_analysis",
   "current_version": "v040",
-  "profile_status": "owner_qa_consolidated",
+  "profile_status": "owner_qa_consolidated_runtime_profile_applied",
   "full_corpus_coding_complete": false,
   "independent_review_complete": false,
   "user_review_complete": false,
-  "stage4_status": "owner_report_calibration_active_pending_prospective_validation",
+  "stage4_status": "paused_transitioned_to_x_trend_workflow",
   "strict_unseen_test_available": false,
   "remaining": [
     "語彙・構文一覧について本人に過不足を確認する",

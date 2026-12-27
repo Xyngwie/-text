@@ -1,0 +1,72 @@
+name: X trend high-impression draft agent
+
+on:
+  schedule:
+    # Daily at 09:17 JST (00:17 UTC). Runs only when repo variable X_TREND_AGENT_ENABLED == 'true'.
+    - cron: "17 0 * * *"
+  workflow_dispatch:
+    inputs:
+      max_items:
+        description: Maximum candidate Issues per run
+        required: false
+        default: "1"
+      query:
+        description: Optional custom search query (blank = Japan trends)
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+  issues: write
+
+concurrency:
+  group: x-trend-agent
+  cancel-in-progress: false
+
+jobs:
+  crawl-and-draft:
+    if: github.event_name == 'workflow_dispatch' || vars.X_TREND_AGENT_ENABLED == 'true'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Crawl high-impression X topics
+        env:
+          X_BEARER_TOKEN: ${{ secrets.X_BEARER_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          MAX_ITEMS: ${{ inputs.max_items || '1' }}
+          CUSTOM_QUERY: ${{ inputs.query || '' }}
+        run: |
+          args=(
+            --max-items "$MAX_ITEMS"
+            --exclude-existing-issues
+            --repo "$GITHUB_REPOSITORY"
+            --skip-if-unconfigured
+            --output "$RUNNER_TEMP/x_candidates.json"
+          )
+          if [ -n "$CUSTOM_QUERY" ]; then
+            args+=(--query "$CUSTOM_QUERY")
+          fi
+          python3 tools/x_trend_crawler.py "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Generate X post drafts with consolidated Stage 3 profile
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'auto' }}
+        run: |
+          python3 tools/generate_x_trend_issues.py \
+            --input "$RUNNER_TEMP/x_candidates.json" \
+            --output "$RUNNER_TEMP/x_issue_payloads.json" | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Create deduplicated review Issues
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 tools/publish_issue_payloads.py \
+            --input "$RUNNER_TEMP/x_issue_payloads.json" \
+            --repo "$GITHUB_REPOSITORY" | tee -a "$GITHUB_STEP_SUMMARY"

@@ -1,0 +1,119 @@
+name: X trend revision logging and close-to-post
+
+on:
+  issues:
+    types: [closed, reopened]
+  issue_comment:
+    types: [created, edited]
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: x-trend-feedback-post
+  cancel-in-progress: false
+
+jobs:
+  record-and-post:
+    if: github.actor == github.repository_owner && contains(github.event.issue.labels.*.name, 'x-trend-agent')
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+          fetch-depth: 0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+
+      - name: Download Issue and comments
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          gh api "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER" > "$RUNNER_TEMP/issue.json"
+          gh api --paginate "repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER/comments" \
+            --slurp > "$RUNNER_TEMP/comment_pages.json"
+          python3 - "$RUNNER_TEMP/comment_pages.json" "$RUNNER_TEMP/comments.json" <<'PY'
+          import json, sys
+          pages = json.load(open(sys.argv[1], encoding="utf-8"))
+          json.dump([item for page in pages for item in page], open(sys.argv[2], "w", encoding="utf-8"), ensure_ascii=False)
+          PY
+
+      - name: Accumulate revision diff and optionally post to X on Close
+        env:
+          AUTHORIZED_LOGIN: ${{ github.repository_owner }}
+          ACTOR: ${{ github.actor }}
+          X_AUTO_POST_ENABLED: ${{ vars.X_AUTO_POST_ENABLED || 'false' }}
+          X_API_KEY: ${{ secrets.X_API_KEY }}
+          X_API_SECRET: ${{ secrets.X_API_SECRET }}
+          X_ACCESS_TOKEN: ${{ secrets.X_ACCESS_TOKEN }}
+          X_ACCESS_TOKEN_SECRET: ${{ secrets.X_ACCESS_TOKEN_SECRET }}
+          X_USER_ACCESS_TOKEN: ${{ secrets.X_USER_ACCESS_TOKEN }}
+        run: |
+          args=(
+            --issue-file "$RUNNER_TEMP/issue.json"
+            --comments-file "$RUNNER_TEMP/comments.json"
+            --authorized-login "$AUTHORIZED_LOGIN"
+            --actor "$ACTOR"
+          )
+          if [ "$X_AUTO_POST_ENABLED" = "true" ]; then
+            args+=(--auto-post)
+          fi
+          python3 tools/x_trend_feedback.py "${args[@]}" | tee "$RUNNER_TEMP/x_feedback_result.json"
+          cat "$RUNNER_TEMP/x_feedback_result.json" >> "$GITHUB_STEP_SUMMARY"
+          python3 tools/validate.py
+
+      - name: Commit append-only revision and publication ledgers
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          git add data/publication_events.jsonl
+          if test -f data/x_trend_dispositions.jsonl; then git add data/x_trend_dispositions.jsonl; fi
+          if test -f data/x_revision_diffs.jsonl; then git add data/x_revision_diffs.jsonl; fi
+          if git diff --cached --quiet; then
+            echo "No new X feedback event"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Record X trend feedback and publication status for issue #$ISSUE_NUMBER"
+          for attempt in 1 2 3; do
+            git pull --rebase origin main
+            if git push origin HEAD:main; then exit 0; fi
+          done
+          exit 1
+
+      - name: Notify posting result on Issue (idempotent)
+        if: github.event_name == 'issues' && github.event.action == 'closed'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          python3 - "$RUNNER_TEMP/x_feedback_result.json" "$RUNNER_TEMP/comments.json" "$GITHUB_REPOSITORY" "$ISSUE_NUMBER" <<'PY'
+          import json, subprocess, sys
+          result = json.load(open(sys.argv[1], encoding="utf-8"))
+          comments = json.load(open(sys.argv[2], encoding="utf-8"))
+          repo, issue_number = sys.argv[3], sys.argv[4]
+          status = result.get("post_status")
+          sha = result.get("final_sha256") or "none"
+          marker = f"<!-- x-trend-status:{status}:{sha[:16]} -->"
+          if any(marker in (c.get("body") or "") for c in comments):
+              sys.exit(0)
+          if status == "posted_via_x_api":
+              body = f"{marker}\nXへ自動投稿しました: {result.get('post_url')}\n手直し差分も台帳へ保存済みです。"
+          elif status in {"saved_auto_post_disabled", "saved_missing_x_credentials"}:
+              reason = "自動投稿が無効（`X_AUTO_POST_ENABLED != true`）" if status == "saved_auto_post_disabled" else "X API投稿キー未登録"
+              link = result.get("manual_intent_url")
+              body = (
+                  f"{marker}\n手直し履歴を保存しました（現在 {reason} のため未投稿です）。\n\n"
+                  f"手動で投稿する場合: [X投稿画面を開く]({link})\n"
+                  f"投稿後に `投稿しました <投稿URL>` とコメントすると実投稿URLも台帳へ紐づきます。"
+              )
+          else:
+              sys.exit(0)
+          subprocess.run(["gh", "issue", "comment", str(issue_number), "--repo", repo, "--body", body], check=True)
+          PY

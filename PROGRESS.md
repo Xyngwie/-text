@@ -4,7 +4,7 @@
 - 文脈確認済み：1,930件。未確認：0件。
 - 最新バッチ：B069。
 - 次の開始位置：なし。
-- 第3段階：分析継続中（v040）。[判断・口調の分析](analysis/README.md)。第4段階：本人申告の実投稿18件を校正し、生成時の参照例を追加。[検証手順](docs/STAGE4_VALIDATION.md)を4-1〜4-4に分け、4-1の[基準値](analysis/stage4/baseline_20261129.md)（草稿328件、Close採用率26/72）を固定。4-2以降の未見検証は本人承認待ち。
+- 第3段階：v040＋統合運用プロファイル（[consolidated_generation_profile.json](analysis/consolidated_generation_profile.json)）までで収集・分析を一旦終了（2026-12-27）。[判断・口調の分析](analysis/README.md)。第4段階の毎日検証ループは停止し、[X話題の実運用フロー](docs/X_TREND_WORKFLOW.md)（高インプレッション話題取得→投稿案提示→Close時手直し蓄積＆自動投稿）へ移行。
 
 ## 原本ごとの進捗
 

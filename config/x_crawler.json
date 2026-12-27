@@ -1,0 +1,30 @@
+{
+  "schema_version": 1,
+  "woeid": 23424856,
+  "location_label": "日本",
+  "language": "ja",
+  "max_trends_to_inspect": 3,
+  "posts_per_trend": 10,
+  "max_items_per_run": 1,
+  "min_impressions": 50000,
+  "min_text_length": 25,
+  "exclude_keywords": [
+    "プレゼント企画",
+    "フォロー&リポスト",
+    "フォロー＆リポスト",
+    "フォロー&RT",
+    "フォロー＆RT",
+    "アマギフ",
+    "Amazonギフト",
+    "抽選で",
+    "懸賞",
+    "#PR",
+    "【PR】",
+    "アフィリエイト",
+    "稼げる",
+    "副業紹介",
+    "公式キャンペーン"
+  ],
+  "include_url_in_draft": false,
+  "cost_guard_note": "max_trends_to_inspect=3 x posts_per_trend=10 で1回あたり最大30ポスト読込（約$0.16）に抑制。URLなし投稿は$0.015/件。"
+}
